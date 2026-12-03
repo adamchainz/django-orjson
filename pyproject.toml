@@ -38,6 +38,9 @@ dependencies = [
   "django>=5.2",
   "orjson>=3.10,<4",
 ]
+optional-dependencies.channels = [
+  "channels>=4.2",
+]
 optional-dependencies.drf = [
   "djangorestframework>=3.16",
 ]
@@ -48,6 +51,7 @@ urls.Repository = "https://github.com/adamchainz/django-orjson"
 
 [dependency-groups]
 test = [
+  "channels>=4.2",
   "coverage[toml]",
   "djangorestframework>=3.16",
   "pytest>=9",
@@ -55,6 +59,7 @@ test = [
   "pytest-randomly",
 ]
 docs = [
+  "channels>=4.2",
   "djangorestframework>=3.16",
   "furo>=2024.8.6",
   "sphinx>=7.4.7",
