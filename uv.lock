@@ -76,6 +76,21 @@ wheels = [
 ]
 
 [[package]]
+name = "channels"
+version = "4.3.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "asgiref" },
+    { name = "django", version = "5.2.18", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-13-django-orjson-django52' or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
+    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
+    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/74/92/b18d4bb54d14986a8b35215a1c9e6a7f9f4d57ca63ac9aee8290ebb4957d/channels-4.3.2.tar.gz", hash = "sha256:f2bb6bfb73ad7fb4705041d07613c7b4e69528f01ef8cb9fb6c21d9295f15667", size = 27023, upload-time = "2025-11-20T15:13:05.102Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/16/34/c32915288b7ef482377b6adc401192f98c6a99b3a145423d3b8aed807898/channels-4.3.2-py3-none-any.whl", hash = "sha256:fef47e9055a603900cf16cef85f050d522d9ac4b3daccf24835bd9580705c176", size = 31313, upload-time = "2025-11-20T15:13:02.357Z" },
+]
+
+[[package]]
 name = "charset-normalizer"
 version = "3.5.2"
 source = { registry = "https://pypi.org/simple" }
@@ -362,15 +377,15 @@ name = "django"
 version = "5.2.18"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.11.5' and python_full_version < '3.12'",
-    "python_full_version < '3.11.5'",
     "python_full_version >= '3.13'",
     "python_full_version == '3.12.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.12'",
+    "python_full_version < '3.11.5'",
 ]
 dependencies = [
     { name = "asgiref", marker = "python_full_version < '3.12' or extra == 'group-13-django-orjson-django52' or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
     { name = "sqlparse", marker = "python_full_version < '3.12' or extra == 'group-13-django-orjson-django52' or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
-    { name = "tzdata", marker = "(python_full_version < '3.12' and sys_platform == 'win32') or (sys_platform == 'win32' and extra == 'group-13-django-orjson-django52') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
+    { name = "tzdata", marker = "python_full_version < '3.12' and sys_platform == 'win32' or sys_platform == 'win32' and extra == 'group-13-django-orjson-django52' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/85/fe/79e692b430c7721bf4b812c328bfe687e73e3f28f56611a6a18a97e887cc/django-5.2.18.tar.gz", hash = "sha256:461c5dd06d2ea16bd5ca37d3f46e4def1d6b0fe7588c6f4e2119517bb0af8b2d", size = 10910238, upload-time = "2026-10-06T13:01:09.371Z" }
 wheels = [
@@ -386,9 +401,9 @@ resolution-markers = [
     "python_full_version == '3.12.*'",
 ]
 dependencies = [
-    { name = "asgiref", marker = "(python_full_version >= '3.12' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
-    { name = "sqlparse", marker = "(python_full_version >= '3.12' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
-    { name = "tzdata", marker = "(python_full_version >= '3.12' and sys_platform == 'win32' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
+    { name = "asgiref", marker = "python_full_version >= '3.12' and extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
+    { name = "sqlparse", marker = "python_full_version >= '3.12' and extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
+    { name = "tzdata", marker = "python_full_version >= '3.12' and sys_platform == 'win32' and extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/13/1f/e4c69ec67bedee10428875a44b8b4554d0448a264b50298bfa63d2162708/django-6.0.9.tar.gz", hash = "sha256:8ce037c971f421cfb47d38c097ca233a8f6dd42d9e9501a37e02dd7d08c5cb3f", size = 10955325, upload-time = "2026-10-06T12:57:57.479Z" }
 wheels = [
@@ -404,9 +419,9 @@ resolution-markers = [
     "python_full_version == '3.12.*'",
 ]
 dependencies = [
-    { name = "asgiref", marker = "(python_full_version >= '3.12' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
-    { name = "sqlparse", marker = "(python_full_version >= '3.12' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
-    { name = "tzdata", marker = "(python_full_version >= '3.12' and sys_platform == 'win32' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
+    { name = "asgiref", marker = "python_full_version >= '3.12' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
+    { name = "sqlparse", marker = "python_full_version >= '3.12' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
+    { name = "tzdata", marker = "python_full_version >= '3.12' and sys_platform == 'win32' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/89/24/20d187a22ac821288b53c53b8f696019dcb0c7b4f973f052ade19392c74d/django-6.1.2.tar.gz", hash = "sha256:a1e92451ccb8b514e91bbb3b6d186d20b4030558f116b5d9de6535455ff210b7", size = 11251425, upload-time = "2026-10-06T12:53:29.622Z" }
 wheels = [
@@ -419,12 +434,15 @@ version = "1.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "django", version = "5.2.18", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-13-django-orjson-django52' or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
-    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
-    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
+    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
+    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
     { name = "orjson" },
 ]
 
 [package.optional-dependencies]
+channels = [
+    { name = "channels" },
+]
 drf = [
     { name = "djangorestframework" },
 ]
@@ -440,6 +458,7 @@ django61 = [
     { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
 ]
 docs = [
+    { name = "channels" },
     { name = "djangorestframework" },
     { name = "furo" },
     { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
@@ -448,6 +467,7 @@ docs = [
     { name = "sphinx-copybutton" },
 ]
 test = [
+    { name = "channels" },
     { name = "coverage" },
     { name = "djangorestframework" },
     { name = "pytest" },
@@ -457,23 +477,26 @@ test = [
 
 [package.metadata]
 requires-dist = [
+    { name = "channels", marker = "extra == 'channels'", specifier = ">=4.2" },
     { name = "django", specifier = ">=5.2" },
     { name = "djangorestframework", marker = "extra == 'drf'", specifier = ">=3.16" },
     { name = "orjson", specifier = ">=3.10,<4" },
 ]
-provides-extras = ["drf"]
+provides-extras = ["drf", "channels"]
 
 [package.metadata.requires-dev]
 django52 = [{ name = "django", specifier = ">=5.2a1,<6" }]
 django60 = [{ name = "django", marker = "python_full_version >= '3.12'", specifier = ">=6a1,<6.1" }]
 django61 = [{ name = "django", marker = "python_full_version >= '3.12'", specifier = ">=6.1a1,<6.2" }]
 docs = [
+    { name = "channels", specifier = ">=4.2" },
     { name = "djangorestframework", specifier = ">=3.16" },
     { name = "furo", specifier = ">=2024.8.6" },
     { name = "sphinx", specifier = ">=7.4.7" },
     { name = "sphinx-copybutton", specifier = ">=0.5.2" },
 ]
 test = [
+    { name = "channels", specifier = ">=4.2" },
     { name = "coverage", extras = ["toml"] },
     { name = "djangorestframework", specifier = ">=3.16" },
     { name = "pytest", specifier = ">=9" },
@@ -487,8 +510,8 @@ version = "3.18.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django", version = "5.2.18", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-13-django-orjson-django52' or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
-    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
-    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django60') or (extra == 'group-13-django-orjson-django52' and extra == 'group-13-django-orjson-django61') or (extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61')" },
+    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
+    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra != 'group-13-django-orjson-django52' and extra != 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django52' and (extra == 'group-13-django-orjson-django60' or extra == 'group-13-django-orjson-django61') or extra == 'group-13-django-orjson-django60' and extra == 'group-13-django-orjson-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/8d/b2/1cee76b188301f7d03169ca77fab2b3d3ec5d01b3469189f944af2d7f11a/djangorestframework-3.18.3.tar.gz", hash = "sha256:446a9b352e7eff630421ab3f2328bd2401b109a9470afa4a31189994911ed030", size = 923563, upload-time = "2026-10-06T21:33:51.521Z" }
 wheels = [

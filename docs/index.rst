@@ -28,6 +28,7 @@ Read more in `the introductory blog post <https://adamj.eu/tech/2026/07/15/intro
    sessions
    signing
    testing
+   channels
    rest_framework
    default
    changelog

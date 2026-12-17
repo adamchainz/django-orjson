@@ -2,6 +2,8 @@
 Changelog
 =========
 
+* Add :mod:`django_orjson.channels` with orjson-backed synchronous and asynchronous JSON WebSocket consumers.
+
 * Drop Python 3.10 support.
 
 * Switch package build backend from setuptools to `uv_build <https://docs.astral.sh/uv/concepts/build-backend/>`__.

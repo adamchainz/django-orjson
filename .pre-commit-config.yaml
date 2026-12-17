@@ -61,3 +61,5 @@ repos:
   - id: mypy
     additional_dependencies:
     - django-stubs==6.1.0
+    - orjson>=3.10,<4
+    - types-channels>=4.2
